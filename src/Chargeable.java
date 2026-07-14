@@ -1,0 +1,4 @@
+interface Chargeable {
+
+    void chargeVehicle();
+}
